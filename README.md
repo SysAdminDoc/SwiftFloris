@@ -16,6 +16,12 @@
 
 > **Zero cloud processing. Zero telemetry. Zero account. All features work offline.**
 
+<p align="center">
+  <img src="docs/screenshots/typing.png" width="30%" alt="SwiftFloris typing in its preview field, with word suggestions above the keys">
+  <img src="docs/screenshots/emoji.png" width="30%" alt="The emoji panel open on the smileys tab">
+  <img src="docs/screenshots/settings.png" width="30%" alt="SwiftFloris settings with the Theme section open">
+</p>
+
 > ## Keyboard migration
 >
 > Microsoft retired standalone SwiftKey accounts and shut down the
